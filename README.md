@@ -174,3 +174,6 @@ This is a multi-class classification problem.
    - 3_data_preprocessing.ipynb -> data preprocessing for machine learning
    - 4_data_models.ipynb -> machine learning models based on data
    - 5_data_model_evaluations.ipynb -> in-depth evaluation on models and charts
+
+---
+Developed as a machine learning learning project with AI-assisted guidance for coding and debugging. The implementation was assembled, tested, and reviewed by me.
