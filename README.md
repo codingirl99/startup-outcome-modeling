@@ -176,4 +176,4 @@ This is a multi-class classification problem.
    - 5_data_model_evaluations.ipynb -> in-depth evaluation on models and charts
 
 ---
-Developed as a machine learning learning project with AI-assisted guidance for coding and debugging. The implementation was assembled, tested, and reviewed by me.
+Developed as a machine learning project with AI-assisted guidance for coding and debugging. The implementation was assembled, tested, and reviewed by me.
