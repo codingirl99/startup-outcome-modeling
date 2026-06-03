@@ -1,4 +1,7 @@
 # startup-outcome-modeling
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![Scikit-Learn](https://img.shields.io/badge/ML-Scikit--Learn-orange)
+![Status](https://img.shields.io/badge/Project-Completed-green)
 
 ## One-Sentence Summary  
 This project predicts startup outcomes (Failure, Acquisition, or IPO) using Logistic Regression and Random Forest models on a Kaggle dataset.
@@ -13,17 +16,17 @@ This project predicts startup outcomes, specifically whether a startup will fail
 ## Summary of Work Done
 
 ### Data Exploration
-- **Type:** Tabular dataset (CSV file)  
-- **Features:** Funding rounds, revenue (millions), team size, market size (billions), sector, investor type, founder background, founder experience (years), burn rate (millions), product traction (users), outcome  
-- **Target:** Startup outcome (Failure, Acquisition, IPO)  
-- **Size:** ~100,000 rows  
-- **Split:** 80% training, 20% testing (stratified split)
+**Type:** Tabular dataset (CSV file)  
+**Features:** Funding rounds, revenue (millions), team size, market size (billions), sector, investor type, founder background, founder experience (years), burn rate (millions), product traction (users), outcome  
+**Target:** Startup outcome (Failure, Acquisition, IPO)  
+**Size:** ~100,000 rows  
+**Split:** 80% training, 20% testing (stratified split)
 
 ---
 
 ### Data Visualization  
 
-- **Numerical Feature Distributions**
+**Numerical Feature Distributions**
     - IPO startups show the highest averages in funding rounds, founder experience, team size, and revenue.
     - Acquisition startups sit in the middle range across most financial metrics.
     - Failure startups consistently show the lowest values in revenue and funding.
